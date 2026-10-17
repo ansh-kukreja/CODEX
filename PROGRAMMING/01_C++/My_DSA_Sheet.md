@@ -378,6 +378,8 @@ Flatten a Binary Tree [Solution](https://leetcode.com/problems/flatten-binary-tr
 - House Robber I [Leetcode 198](https://leetcode.com/problems/house-robber)
 </br>House Robber II [Leetcode 213](https://leetcode.com/problems/house-robber-ii)</br>
 
+- Combination Sum IV <b>(Count Ways)</b> [Leetcode 377](https://leetcode.com/problems/combination-sum-iv)
+
 - Count Dearrangements <b>(Reccurence Relation)</b> [CodeStudio](https://www.naukri.com/code360/problems/count-derangements_873861), [Love Babbar](https://youtu.be/NW-BLDQHFXk?si=T_AZb5_O6Sm8o_MB)
 
 - Paint Fence / Ninja and the Fence <b>(Google - VV. IMPORTANT, Reccurence Relation)</b> [CodeStudio](https://www.naukri.com/code360/problems/ninja-and-the-fence_3210208), [Love Babbar](https://youtu.be/5eFh5CC-8KY?si=71Y5dPHaTEemX-CI)
@@ -398,7 +400,7 @@ Longest String Chain [Leetcode 1048](https://leetcode.com/problems/longest-strin
 2D DP
 <hr>
 
-
+- 0/1 Knapsack <b>(Classic Problem, VV. IMPORTANT, Tabulation will do Dimaag Ka Dahi)</b> [GFG](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1), [CodeStudio](https://www.naukri.com/code360/problems/0-1-knapsack_920542), [CodeStoryWithMIK](https://www.youtube.com/watch?v=97ogFz0NkAo&t=252s)
 
 
 
