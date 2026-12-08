@@ -53,3 +53,36 @@ int climbStairs(int n) {
 
     return dp[n];
 }
+
+
+
+
+
+
+
+
+// int solve(int i, int n, vector<int>& dp) {
+//         if (i == n) 
+//             return 1;
+
+//         if (i > n)
+//             return 0;
+        
+//         if (dp[i] != -1)
+//             return dp[i];
+
+//         return dp[i] = solve(i+1, n, dp) + solve(i+2, n, dp);
+//     }
+
+
+// int main() {
+//     int n;
+//     cout<<"\n\nEnter input: ";
+//     cin>>n;
+
+//     vector<int> dp(n+1, -1);
+
+//     int ans = solve(0, n, dp);
+
+//     cout<<"\nTotal Ways : "<<ans<<endl;
+// }

@@ -1,6 +1,4 @@
-## Pending Topics
+## Pending Topics to Revise
 
-- HTML
-- SQL
-
+- CSS
 

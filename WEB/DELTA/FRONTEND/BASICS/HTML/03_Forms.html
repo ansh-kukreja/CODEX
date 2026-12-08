@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>
+    
+    <form action="">
+        <input type="text" placeholder="Enter name"><br>
+        <input type="password"><br>
+        <input type="number"><br>
+        <input type="time"><br>
+        <input type="date"><br>
+        <input type="color"><br>
+        <input type="checkbox" checked><br>
+
+        <div class="RadioButtons">
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+        </div>
+
+        <div>
+            Choose your profession
+            <select name="profession" id="profession">
+                <option value="null">--</option>
+                <option value="soap_seller">Soap Seller</option>
+                <option value="special_forces">Special Forces</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="aura">Pick your Aura</label>
+            <input type="range" min="-10000" max="10000" name="aura">
+        </div>
+
+        <div>
+            <label for="shayari">Shayari</label>
+            <textarea name="shayari" id="shayari" placeholder="Irshad" rows="4" cols="70"></textarea>
+        </div>
+    </form>
+
+    <br><br>
+
+    <form action="">
+        <label for="username">Username</label>
+        <input type="text" id="username">
+
+        <br>
+        <button type="submit">Submit Button</button><br>
+        <button type="reset">Reset Button</button><br>
+        <button type="button">Normal Button</button><br>
+    </form>
+    
+</body>
+</html>

@@ -251,6 +251,8 @@ Flatten a Binary Tree [Solution](https://leetcode.com/problems/flatten-binary-tr
 - Serialize & Deserialize Binary Tree <b>(PENDING)</b> [Leetcode 297](https://leetcode.com/problems/serialize-and-deserialize-binary-tree)
 
 
+- Number of Ways to Reorder Array to get Same BST <b>(P&C, Pascal's Triangle, VV Good & Important)</b> [Leetcode 1569](https://leetcode.com/problems/number-of-ways-to-reorder-array-to-get-same-bst?envType=daily-question&envId=2026-10-18), [CodeStoryWithMIK](https://youtu.be/YMe9Q2yZvBo?si=sqPnY8tBSAd-xMj7)
+
 
 
 
@@ -378,7 +380,11 @@ Flatten a Binary Tree [Solution](https://leetcode.com/problems/flatten-binary-tr
 - House Robber I [Leetcode 198](https://leetcode.com/problems/house-robber)
 </br>House Robber II [Leetcode 213](https://leetcode.com/problems/house-robber-ii)</br>
 
+- Coin Change I <b>(Count Ways)</b> [Leetcode 322](https://leetcode.com/problems/coin-change)
+
 - Combination Sum IV <b>(Count Ways)</b> [Leetcode 377](https://leetcode.com/problems/combination-sum-iv)
+
+- Minimum Cost for Tickets <b>(Pattern, VV. Important)</b> [Leetcode 983](https://leetcode.com/problems/minimum-cost-for-tickets)
 
 - Count Dearrangements <b>(Reccurence Relation)</b> [CodeStudio](https://www.naukri.com/code360/problems/count-derangements_873861), [Love Babbar](https://youtu.be/NW-BLDQHFXk?si=T_AZb5_O6Sm8o_MB)
 
@@ -388,6 +394,7 @@ Flatten a Binary Tree [Solution](https://leetcode.com/problems/flatten-binary-tr
 
 - Longest Increasing Subsequence <b>(Pattern LIS)</b> [Leetcode 300](https://leetcode.com/problems/longest-increasing-subsequence)
 <br><i><b>Sub-Problems</b><br>
+Russian Doll Envelopes [Leetcode 354](https://leetcode.com/problems/russian-doll-envelopes)</br>
 Maximum Length of Pair Chain [Leetcode 646](https://leetcode.com/problems/maximum-length-of-pair-chain)</br>
 Longest String Chain [Leetcode 1048](https://leetcode.com/problems/longest-string-chain)</br>
 ==> Lec #15 - #18 is Pending of this Pattern
@@ -402,6 +409,13 @@ Longest String Chain [Leetcode 1048](https://leetcode.com/problems/longest-strin
 
 - 0/1 Knapsack <b>(Classic Problem, VV. IMPORTANT, Tabulation will do Dimaag Ka Dahi)</b> [GFG](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1), [CodeStudio](https://www.naukri.com/code360/problems/0-1-knapsack_920542), [CodeStoryWithMIK](https://www.youtube.com/watch?v=97ogFz0NkAo&t=252s)
 
+- Count Square Submatrices with All Ones <b>(Good Qs)</b> [Leetcode 1277](https://leetcode.com/problems/count-square-submatrices-with-all-ones)
+
+- Matrix Chain Multiplication <b>(Pattern MCM)</b> [GFG](https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1)
+<br><i><b>Sub-Problems</b><br>
+Minimum Score Triangulation of Polygon <b>(Must Solve)</b> [Leetcode 1039](https://leetcode.com/problems/minimum-score-triangulation-of-polygon)</br>
+
+</i>
 
 
 
@@ -417,3 +431,34 @@ DP on Strings
 - Edit Distance <b>(DP on Strings)</b> [Leetcode 72](https://leetcode.com/problems/edit-distance)
 
 - Longest Palindromic Substring <b>(DP on Strings)</b> [Leetcode 5](https://leetcode.com/problems/longest-palindromic-substring)
+
+
+
+
+<hr>
+DP on Grids
+<hr>
+
+- Minimum XOR Path in Grid <b>(Bitwise Operations)</b> [Leetcode 3882](https://leetcode.com/problems/minimum-xor-path-in-a-grid?envType=daily-question&envId=2026-10-28)
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br>
+<br>
+<br>
+<br>
+
+
+## Tricky (Miscellaneous)
+
+- Minimum Moves to Equal Array Elements <b>(Maths)</b> [Leetcode 453](https://leetcode.com/problems/minimum-moves-to-equal-array-elements?envType=daily-question&envId=2026-11-01)
