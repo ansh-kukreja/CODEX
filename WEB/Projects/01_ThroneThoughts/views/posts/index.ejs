@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Throne Thoughts</title>
+</head>
+<body>
+    <h1>All Posts</h1>
+
+    <ul>
+        <% for (let post of allPosts) { %>
+            <li>
+                <a href="/posts/<%= post._id %>"> 
+                    <%= post.content %> 
+                </a>
+            </li>
+
+            <br>
+        <% } %>
+    </ul>
+
+</body>
+</html>
+

@@ -386,7 +386,7 @@ Flatten a Binary Tree [Solution](https://leetcode.com/problems/flatten-binary-tr
 
 - Minimum Cost for Tickets <b>(Pattern, VV. Important)</b> [Leetcode 983](https://leetcode.com/problems/minimum-cost-for-tickets)
 
-- Count Dearrangements <b>(Reccurence Relation)</b> [CodeStudio](https://www.naukri.com/code360/problems/count-derangements_873861), [Love Babbar](https://youtu.be/NW-BLDQHFXk?si=T_AZb5_O6Sm8o_MB)
+- Count Dearrangements <b>(Reccurence Relation, Good Question)</b> [CodeStudio](https://www.naukri.com/code360/problems/count-derangements_873861), [Love Babbar](https://youtu.be/NW-BLDQHFXk?si=T_AZb5_O6Sm8o_MB)
 
 - Paint Fence / Ninja and the Fence <b>(Google - VV. IMPORTANT, Reccurence Relation)</b> [CodeStudio](https://www.naukri.com/code360/problems/ninja-and-the-fence_3210208), [Love Babbar](https://youtu.be/5eFh5CC-8KY?si=71Y5dPHaTEemX-CI)
 
@@ -441,7 +441,7 @@ DP on Grids
 
 - Minimum XOR Path in Grid <b>(Bitwise Operations)</b> [Leetcode 3882](https://leetcode.com/problems/minimum-xor-path-in-a-grid?envType=daily-question&envId=2026-10-28)
 
-
+- Count Fertile Pyramids in a Land <b>(Good Question)</b> [Leetcode 2088](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/?envType=daily-question&envId=2026-12-14)
 
 
 
@@ -462,3 +462,51 @@ DP on Grids
 ## Tricky (Miscellaneous)
 
 - Minimum Moves to Equal Array Elements <b>(Maths)</b> [Leetcode 453](https://leetcode.com/problems/minimum-moves-to-equal-array-elements?envType=daily-question&envId=2026-11-01)
+
+
+
+<br>
+<br>
+<br>
+<br>
+
+
+## PENDING PODs
+
+- <b>(Dimaag ka dahi)</b> [Leetcode 1096](https://leetcode.com/problems/brace-expansion-ii/?envType=daily-question&envId=2026-09-25)
+
+- <b>(Segment Trees)</b> [Leetcode 2916](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/?envType=daily-question&envId=2026-10-16)
+
+- [Leetcode 3841](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/?envType=daily-question&envId=2026-10-29)
+
+- [Leetcode 3970](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/?envType=daily-question&envId=2026-10-30)
+
+- [3505](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/?envType=daily-question&envId=2026-11-04)
+
+- [1882](https://leetcode.com/problems/process-tasks-using-servers/?envType=daily-question&envId=2026-11-07)
+
+- [1606](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/?envType=daily-question&envId=2026-11-09)
+
+- [3420](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/?envType=daily-question&envId=2026-11-13)
+
+- []()
+
+- []()
+
+- []()
+
+- []()
+
+- []()
+
+- []()
+
+- []()
+
+- []()
+
+- []()
+
+- []()
+
+- []()

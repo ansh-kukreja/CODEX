@@ -6,7 +6,7 @@ info = {
     "age": 22,
     "cgpa": 9.2,
     "subjects": ["OOPS", "DS", "DBMS", "OS"],
-    22: "age",
+    23: "age",
     14.5: "arm size"
 }
 
@@ -14,7 +14,7 @@ print(type(info))
 
 print(info["name"])
 print(info["subjects"])
-print(info[22])
+print(info[23])
 print(info[14.5])
 
 print(info.keys())       # Returns all Keys
