@@ -409,11 +409,13 @@ Longest String Chain [Leetcode 1048](https://leetcode.com/problems/longest-strin
 
 - 0/1 Knapsack <b>(Classic Problem, VV. IMPORTANT, Tabulation will do Dimaag Ka Dahi)</b> [GFG](https://www.geeksforgeeks.org/problems/0-1-knapsack-problem0945/1), [CodeStudio](https://www.naukri.com/code360/problems/0-1-knapsack_920542), [CodeStoryWithMIK](https://www.youtube.com/watch?v=97ogFz0NkAo&t=252s)
 
+- Maximal Square <b>(Pattern, Important)</b> [Leetcode 211](https://leetcode.com/problems/maximal-square/)
+
 - Count Square Submatrices with All Ones <b>(Good Qs)</b> [Leetcode 1277](https://leetcode.com/problems/count-square-submatrices-with-all-ones)
 
 - Matrix Chain Multiplication <b>(Pattern MCM)</b> [GFG](https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1)
 <br><i><b>Sub-Problems</b><br>
-Minimum Score Triangulation of Polygon <b>(Must Solve)</b> [Leetcode 1039](https://leetcode.com/problems/minimum-score-triangulation-of-polygon)</br>
+Minimum Score Triangulation of Polygon <b>(Must Solve, IMPORTANT)</b> [Leetcode 1039](https://leetcode.com/problems/minimum-score-triangulation-of-polygon)</br>
 
 </i>
 
@@ -473,13 +475,15 @@ DP on Grids
 
 ## PENDING PODs
 
-- <b>(Dimaag ka dahi)</b> [Leetcode 1096](https://leetcode.com/problems/brace-expansion-ii/?envType=daily-question&envId=2026-09-25)
+- [3500](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/?envType=daily-question&envId=2026-12-18)
 
-- <b>(Segment Trees)</b> [Leetcode 2916](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/?envType=daily-question&envId=2026-10-16)
+- [1096](https://leetcode.com/problems/brace-expansion-ii/?envType=daily-question&envId=2026-09-25) <b>(Dimaag ka dahi)</b> 
 
-- [Leetcode 3841](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/?envType=daily-question&envId=2026-10-29)
+- [2916](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/?envType=daily-question&envId=2026-10-16) <b>(Segment Trees)</b>
 
-- [Leetcode 3970](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/?envType=daily-question&envId=2026-10-30)
+- [3841](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/?envType=daily-question&envId=2026-10-29)
+
+- [3970](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/?envType=daily-question&envId=2026-10-30)
 
 - [3505](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/?envType=daily-question&envId=2026-11-04)
 
@@ -489,24 +493,34 @@ DP on Grids
 
 - [3420](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/?envType=daily-question&envId=2026-11-13)
 
-- []()
+- [2911](https://leetcode.com/problems/minimum-changes-to-make-k-semi-palindromes/?envType=daily-question&envId=2026-11-17)
 
-- []()
+- [2914](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/?envType=daily-question&envId=2026-11-18)
 
-- []()
+- [3041](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/?envType=daily-question&envId=2026-11-20)
 
-- []()
+- [3331](https://leetcode.com/problems/find-subtree-sizes-after-changes/?envType=daily-question&envId=2026-11-21)
 
-- []()
+- [3934](https://leetcode.com/problems/smallest-unique-subarray/?envType=daily-question&envId=2026-11-25)
 
-- []()
+- [3946](https://leetcode.com/problems/maximum-number-of-items-from-sale-i/?envType=daily-question&envId=2026-11-27)
 
-- []()
+- [2076](https://leetcode.com/problems/process-restricted-friend-requests/?envType=daily-question&envId=2026-11-29)
 
-- []()
+- [1201](https://leetcode.com/problems/ugly-number-iii/?envType=daily-question&envId=2026-12-01)
 
-- []()
+- [1203](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/?envType=daily-question&envId=2026-12-03)
 
-- []()
+- [2097](https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06)
 
-- []()
+- [2256](https://leetcode.com/problems/minimum-average-difference/?envType=daily-question&envId=2026-12-08)
+
+- [2301](https://leetcode.com/problems/match-substring-after-replacement/?envType=daily-question&envId=2026-12-09)
+
+- [2295](https://leetcode.com/problems/replace-elements-in-an-array/?envType=daily-question&envId=2026-12-10)
+
+- [3983](https://leetcode.com/problems/subsequence-after-one-replacement/?envType=daily-question&envId=2026-12-11)
+
+- [3732](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/?envType=daily-question&envId=2026-12-12)
+
+- [1844](https://leetcode.com/problems/replace-all-digits-with-characters/?envType=daily-question&envId=2026-12-13)

@@ -5,24 +5,38 @@
 <br/>
 
 To activate a virtual enviornment <br>
-``conda activate``
+```
+conda activate
+```
 
 To list all packages <br>
-``conda list``
+```
+conda list
+```
 
 To create a new enviornment <br>
-``conda create -n NAME``
+```
+conda create -n NAME
+```
 
 To get list of Enviornments <br>
-``conda env list``
+```
+conda env list
+```
 
 To delete an enviornment <br>
-``conda env remove -n NAME`` <br>
-or <br>
-``conda remove -n NAME --all``
+```
+conda env remove -n NAME
+
+or
+
+conda remove -n NAME --all
+```
 
 To deactivate <br>
-``conda deactivate``
+```
+conda deactivate
+```
 
 
 
@@ -32,6 +46,19 @@ To deactivate <br>
 <br/>
 
 # Jupyter Notebook
+
+Installation of Jupyter
+
+- open terminal, and "mkdir Installation", then "cd Installation"
+
+- now do "conda activate"
+
+- Download jupyter "conda install jupyter"
+
+
+<br>
+<br>
+
 
 To Open Jupyter Notebook <br>
 ```
