@@ -1,0 +1,21 @@
+body {
+    background-color: rgb(2, 191, 191);
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color:rgb(218, 216, 216);
+    position:sticky;
+    top: 0;
+    width: 100%;
+    height: 40px;
+}
+
+footer {
+    background-color:rgb(218, 216, 216);
+    position: sticky;
+    bottom: 0;
+    width: 100%;
+    height: 24px;
+}

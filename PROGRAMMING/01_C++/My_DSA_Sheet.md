@@ -394,7 +394,6 @@ Flatten a Binary Tree [Solution](https://leetcode.com/problems/flatten-binary-tr
 
 - Longest Increasing Subsequence <b>(Pattern LIS)</b> [Leetcode 300](https://leetcode.com/problems/longest-increasing-subsequence)
 <br><i><b>Sub-Problems</b><br>
-Russian Doll Envelopes [Leetcode 354](https://leetcode.com/problems/russian-doll-envelopes)</br>
 Maximum Length of Pair Chain [Leetcode 646](https://leetcode.com/problems/maximum-length-of-pair-chain)</br>
 Longest String Chain [Leetcode 1048](https://leetcode.com/problems/longest-string-chain)</br>
 ==> Lec #15 - #18 is Pending of this Pattern
@@ -434,6 +433,8 @@ DP on Strings
 
 - Longest Palindromic Substring <b>(DP on Strings)</b> [Leetcode 5](https://leetcode.com/problems/longest-palindromic-substring)
 
+- Check if an Original String Exists Given Two Encoded Strings <b>(Many Cases)</b> [Leetcode 2060](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/?envType=daily-question&envId=2026-12-21)
+
 
 
 
@@ -448,6 +449,26 @@ DP on Grids
 
 
 
+<hr>
+DP + Binary Search
+<hr>
+
+- Longest Increasing Subsequence <b>(Pattern LIS, VVV. IMPORTANT)</b> [Leetcode 300](https://leetcode.com/problems/longest-increasing-subsequence), [Love Babbar](https://youtu.be/MYHajVcnXSA?si=2Z9irDGW1bQrAln0)
+
+- Russian Doll Envelopes <b>(Pattern LIS)</b> [Leetcode 354](https://leetcode.com/problems/russian-doll-envelopes)
+
+- Maximum Height by Stacking Cuboids <b>(Pattern LIS)</b> [Leetcode 1691](https://leetcode.com/problems/maximum-height-by-stacking-cuboids/)
+
+
+
+
+<hr>
+DP + Monotonic Stack
+<hr>
+
+- Sum of Subarray Minimums <b>(Pending, VVV. IMPORTANT)</b> [Leetcode 907](https://leetcode.com/problems/sum-of-subarray-minimums/)
+
+- Total Appeal of a String <b>(Dealing with all subarrays without finding em'all)</b> [Leetcode 2262](https://leetcode.com/problems/total-appeal-of-a-string/?envType=daily-question&envId=2026-12-23)
 
 
 
@@ -475,9 +496,9 @@ DP on Grids
 
 ## PENDING PODs
 
-- [3500](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/?envType=daily-question&envId=2026-12-18)
+- [3500](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/?envType=daily-question&envId=2026-12-18) <b>(Big Brain Problem)</b>
 
-- [1096](https://leetcode.com/problems/brace-expansion-ii/?envType=daily-question&envId=2026-09-25) <b>(Dimaag ka dahi)</b> 
+- [1096](https://leetcode.com/problems/brace-expansion-ii/?envType=daily-question&envId=2026-09-25) <b>(Dimaag ka dahi problem)</b> 
 
 - [2916](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/?envType=daily-question&envId=2026-10-16) <b>(Segment Trees)</b>
 
@@ -512,8 +533,6 @@ DP on Grids
 - [1203](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/?envType=daily-question&envId=2026-12-03)
 
 - [2097](https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06)
-
-- [2256](https://leetcode.com/problems/minimum-average-difference/?envType=daily-question&envId=2026-12-08)
 
 - [2301](https://leetcode.com/problems/match-substring-after-replacement/?envType=daily-question&envId=2026-12-09)
 

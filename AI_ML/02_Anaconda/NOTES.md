@@ -85,5 +85,9 @@ conda install jupyterlab
 
 To Start Jupyter Lab <br>
 ```
+cd Installation
+
+conda activate
+
 jupyter lab
 ```

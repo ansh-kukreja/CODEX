@@ -48,37 +48,3 @@ cd init
 
 node index.js
 ```
-
-
-
-
-<br>
-<br>
-
-## To Setup EJS
-
-```
-const path = require("path");
-
-app.set("view engine", "ejs");
-app.set("views", path.join(__dirname, "views"));
-```
-
-- Create "views" Folder
-
-```
-e.g.
-res.render("posts/index.ejs", {allPosts});
-```
-
-
-
-
-<br>
-<br>
-
-## To make "req" object readable
-```
-app.use(express.urlencoded({extended: true}));
-```
-

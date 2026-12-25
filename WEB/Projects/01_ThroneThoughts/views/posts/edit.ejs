@@ -1,0 +1,16 @@
+<% layout("/layouts/boilerplate.ejs") %>
+
+<body>
+    <h1>Update Post</h1>
+
+    <form method="POST" action="/posts/<%= post._id %>?_method=PUT">
+        
+        <br>
+
+        <textarea name="post[content]"><%= post.content %></textarea>
+
+        <br><br>
+
+        <button>Update Post</button>
+    </form>
+</body>
