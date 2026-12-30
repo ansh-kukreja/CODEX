@@ -392,12 +392,22 @@ Flatten a Binary Tree [Solution](https://leetcode.com/problems/flatten-binary-tr
 
 - Maximum Alternating Subsequence Sum <b>(VV. IMPORTANT)</b> [Leetcode 1911](https://leetcode.com/problems/maximum-alternating-subsequence-sum)
 
-- Longest Increasing Subsequence <b>(Pattern LIS)</b> [Leetcode 300](https://leetcode.com/problems/longest-increasing-subsequence)
-<br><i><b>Sub-Problems</b><br>
-Maximum Length of Pair Chain [Leetcode 646](https://leetcode.com/problems/maximum-length-of-pair-chain)</br>
-Longest String Chain [Leetcode 1048](https://leetcode.com/problems/longest-string-chain)</br>
-==> Lec #15 - #18 is Pending of this Pattern
-</i>
+
+
+
+<hr>
+LIS Pattern
+<hr>
+
+- Longest Increasing Subsequence <b>(The OG Pattern)</b> [Leetcode 300](https://leetcode.com/problems/longest-increasing-subsequence)
+
+- Maximum Length of Pair Chain [Leetcode 646](https://leetcode.com/problems/maximum-length-of-pair-chain)
+
+- Longest String Chain [Leetcode 1048](https://leetcode.com/problems/longest-string-chain)</br>
+
+- Longest Arithmetic Subsequence <b>(VVV. IMPORTANT)</b> [Leetcode 1027](https://leetcode.com/problems/longest-arithmetic-subsequence/)
+
+- ==> Lec #15 - #18 is Pending of this Pattern (CodeStoryWithMIK)
 
 
 
@@ -415,8 +425,13 @@ Longest String Chain [Leetcode 1048](https://leetcode.com/problems/longest-strin
 - Matrix Chain Multiplication <b>(Pattern MCM)</b> [GFG](https://www.geeksforgeeks.org/problems/matrix-chain-multiplication0303/1)
 <br><i><b>Sub-Problems</b><br>
 Minimum Score Triangulation of Polygon <b>(Must Solve, IMPORTANT)</b> [Leetcode 1039](https://leetcode.com/problems/minimum-score-triangulation-of-polygon)</br>
-
 </i>
+
+- Guess the Number Higher or Lower II <b>(Understanding the problem statement is the task)</b> [Leetcode 375](https://leetcode.com/problems/guess-number-higher-or-lower-ii/)
+
+- Best Time to Buy and Sell Stock II <b>(Good one)</b> [Leetcode 122](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/)
+
+- Longest Common Subsequence <b>(Famous Problem)</b> [Leetcode 1143](https://leetcode.com/problems/longest-common-subsequence/)
 
 
 
@@ -445,6 +460,19 @@ DP on Grids
 - Minimum XOR Path in Grid <b>(Bitwise Operations)</b> [Leetcode 3882](https://leetcode.com/problems/minimum-xor-path-in-a-grid?envType=daily-question&envId=2026-10-28)
 
 - Count Fertile Pyramids in a Land <b>(Good Question)</b> [Leetcode 2088](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/?envType=daily-question&envId=2026-12-14)
+
+- Maximal Rectangle <b>(VVV. IMPORTANT PATTERN)</b> [Leetcode 85](https://leetcode.com/problems/maximal-rectangle/)
+
+
+
+
+<hr>
+DP on Trees
+<hr>
+
+- Unique Binary Search Trees <b>(Catalan Number Pattern)</b> [Leetcode 96](https://leetcode.com/problems/unique-binary-search-trees/)
+
+- Minimum Cost Tree From Leaf Values <b>(Ajeeb sa Question)</b> [1130](https://leetcode.com/problems/minimum-cost-tree-from-leaf-values/)
 
 
 
@@ -501,6 +529,8 @@ DP + Monotonic Stack
 - [1096](https://leetcode.com/problems/brace-expansion-ii/?envType=daily-question&envId=2026-09-25) <b>(Dimaag ka dahi problem)</b> 
 
 - [2916](https://leetcode.com/problems/subarrays-distinct-element-sum-of-squares-ii/?envType=daily-question&envId=2026-10-16) <b>(Segment Trees)</b>
+
+- [3530](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/?envType=daily-question&envId=2026-12-29) <b>(DP on Graphs)</b>
 
 - [3841](https://leetcode.com/problems/palindromic-path-queries-in-a-tree/?envType=daily-question&envId=2026-10-29)
 

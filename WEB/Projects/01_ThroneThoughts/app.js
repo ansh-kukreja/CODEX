@@ -29,6 +29,16 @@ app.use(express.static(path.join(__dirname, "/public")));
 
 // ===========================================================================================
 
+// Request Logger
+app.use((req, res, next) => {
+    const currTime = new Date(Date.now()).toString();
+    console.log("---- API CALL ----");
+    console.log(req.method, req.hostname, req.path, currTime);
+    next();
+});
+
+// ===========================================================================================
+
 
 app.get('/', (req, res) => {
     res.redirect("/posts");

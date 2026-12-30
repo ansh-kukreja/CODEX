@@ -3,16 +3,22 @@
 <body>
     <h1>All Posts</h1>
 
-    <ul>
+    <div class="row">
+
         <% for (let post of allPosts) { %>
-            <li>
-                <a href="/posts/<%= post._id %>"> 
-                    <%= post.content %> 
+
+            <div id="card">
+                
+                <a href="/posts/<%= post._id %>">
+                    <p><%= post.content %></p>
                 </a>
-            </li>
+
+            </div>
 
             <br>
         <% } %>
-    </ul>
+
+    </div>
+    
 
 </body>
